@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Test_edge(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="NavigateToApllicationUsingTestNG.UsingTestNGAmazon">
+        <methods>
+          <include name="as"/>
+          <include name="bt"/>
+          <include name="ac"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="at"/>
+          <include name="amazon" invocation-numbers="0"/>
+          <include name="am"/>
+          <include name="bm"/>
+        </methods>
+      </class> <!-- NavigateToApllicationUsingTestNG.UsingTestNGAmazon -->
+      <class name="NavigateToApllicationUsingTestNG.UsingTestNGJioMart">
+        <methods>
+          <include name="bt"/>
+          <include name="ac"/>
+          <include name="as"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="Jiomart" invocation-numbers="0"/>
+          <include name="at"/>
+          <include name="am"/>
+          <include name="bm"/>
+        </methods>
+      </class> <!-- NavigateToApllicationUsingTestNG.UsingTestNGJioMart -->
+      <class name="NavigateToApllicationUsingTestNG.UsingTestNGSwiggy">
+        <methods>
+          <include name="bt"/>
+          <include name="ac"/>
+          <include name="as"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="at"/>
+          <include name="am"/>
+          <include name="swiggy" invocation-numbers="0"/>
+          <include name="bm"/>
+        </methods>
+      </class> <!-- NavigateToApllicationUsingTestNG.UsingTestNGSwiggy -->
+      <class name="NavigateToApllicationUsingTestNG.UsingTestNGFlipkart">
+        <methods>
+          <include name="bt"/>
+          <include name="ac"/>
+          <include name="as"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="Flipkart" invocation-numbers="0"/>
+          <include name="at"/>
+          <include name="am"/>
+          <include name="bm"/>
+        </methods>
+      </class> <!-- NavigateToApllicationUsingTestNG.UsingTestNGFlipkart -->
+    </classes>
+  </test> <!-- Test_edge(failed) -->
+</suite> <!-- Failed suite [Suite] -->
